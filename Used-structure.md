@@ -1,3 +1,7 @@
+!!OUT OF DATE!!
+This will be fixed in the next few weeks/months
+
+
 The following structure is used:
 
 * **SubTestProject**
